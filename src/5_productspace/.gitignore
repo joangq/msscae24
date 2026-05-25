@@ -1,0 +1,9 @@
+*.csv
+*.png
+*.pdf
+*.jpg
+*.mp4
+*.pyc
+venv/
+.idea/
+
